@@ -1,0 +1,14 @@
+com\example\demo\config\ApiClientsConfig.class
+com\example\demo\exception\ExternalApiException.class
+com\example\demo\exception\NotFoundException.class
+com\example\demo\DemoApplication.class
+com\example\demo\client\CoinGeckoClient$1.class
+com\example\demo\client\FrankfurterClient$LatestRates.class
+com\example\demo\client\FrankfurterClient.class
+com\example\demo\client\FrankfurterClient$1.class
+com\example\demo\dto\PriceResponse.class
+com\example\demo\service\ConversionService.class
+com\example\demo\dto\ConversionResponse.class
+com\example\demo\web\CryptoController.class
+com\example\demo\web\ApiExceptionHandler.class
+com\example\demo\client\CoinGeckoClient.class
