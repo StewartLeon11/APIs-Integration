@@ -4,6 +4,7 @@ import java.math.BigDecimal;
 import java.util.Map;
 
 import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.cache.annotation.Cacheable;
 import org.springframework.core.ParameterizedTypeReference;
 import org.springframework.stereotype.Component;
 import org.springframework.web.client.RestClient;
@@ -22,7 +23,9 @@ public class CoinGeckoClient {
 
     /**
      * Devuelve el precio de la criptomoneda en USD, o {@code null} si el id no existe.
+     * Cacheado 5 minutos. Los {@code null} (cripto no encontrada) y las excepciones no se cachean.
      */
+    @Cacheable(cacheNames = "coingecko-usd-price", key = "#coinId", unless = "#result == null")
     public BigDecimal getUsdPrice(String coinId) {
         Map<String, Map<String, BigDecimal>> body;
         try {

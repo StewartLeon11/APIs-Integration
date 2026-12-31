@@ -1,6 +1,17 @@
 server:
   port: 8080
 
+spring:
+  cache:
+    type: caffeine
+    cache-names:
+      - coingecko-usd-price
+      - frankfurter-usd-rate
+      - frankfurter-currencies
+    caffeine:
+      # Las entradas expiran 5 minutos después de escribirse.
+      spec: expireAfterWrite=5m
+
 apis:
   coingecko:
     base-url: https://api.coingecko.com/api/v3

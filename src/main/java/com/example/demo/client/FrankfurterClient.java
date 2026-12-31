@@ -5,6 +5,7 @@ import java.time.LocalDate;
 import java.util.Map;
 
 import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.cache.annotation.Cacheable;
 import org.springframework.core.ParameterizedTypeReference;
 import org.springframework.stereotype.Component;
 import org.springframework.web.client.HttpClientErrorException;
@@ -26,7 +27,9 @@ public class FrankfurterClient {
     /**
      * Devuelve cuántas unidades de {@code currency} equivalen a 1 USD.
      * Lanza {@link NotFoundException} si la moneda no está soportada.
+     * Cacheado 5 minutos. Las excepciones no se cachean.
      */
+    @Cacheable(cacheNames = "frankfurter-usd-rate", key = "#currency")
     public BigDecimal getUsdRate(String currency) {
         if ("USD".equals(currency)) {
             return BigDecimal.ONE;
@@ -57,8 +60,9 @@ public class FrankfurterClient {
     }
 
     /**
-     * Devuelve el catálogo de monedas (código -> nombre).
+     * Devuelve el catálogo de monedas (código -> nombre). Cacheado 5 minutos.
      */
+    @Cacheable(cacheNames = "frankfurter-currencies")
     public Map<String, String> getCurrencies() {
         Map<String, String> currencies;
         try {
