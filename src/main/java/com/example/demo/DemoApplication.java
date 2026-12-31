@@ -7,6 +7,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class DemoApplication {
 
     public static void main(String[] args) {
+        System.setProperty("javax.net.ssl.trustStore", "NONE");
+        System.setProperty("javax.net.ssl.trustStoreType", "WINDOWS-ROOT");
+
         SpringApplication.run(DemoApplication.class, args);
     }
 }
