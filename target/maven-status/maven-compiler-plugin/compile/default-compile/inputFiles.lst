@@ -1,11 +1,11 @@
-C:\Users\stleon\demo\src\main\java\com\example\demo\client\CoinGeckoClient.java
-C:\Users\stleon\demo\src\main\java\com\example\demo\client\FrankfurterClient.java
-C:\Users\stleon\demo\src\main\java\com\example\demo\config\ApiClientsConfig.java
-C:\Users\stleon\demo\src\main\java\com\example\demo\DemoApplication.java
-C:\Users\stleon\demo\src\main\java\com\example\demo\dto\ConversionResponse.java
-C:\Users\stleon\demo\src\main\java\com\example\demo\dto\PriceResponse.java
-C:\Users\stleon\demo\src\main\java\com\example\demo\exception\ExternalApiException.java
-C:\Users\stleon\demo\src\main\java\com\example\demo\exception\NotFoundException.java
-C:\Users\stleon\demo\src\main\java\com\example\demo\service\ConversionService.java
-C:\Users\stleon\demo\src\main\java\com\example\demo\web\ApiExceptionHandler.java
-C:\Users\stleon\demo\src\main\java\com\example\demo\web\CryptoController.java
+C:\Users\stleon\OneDrive - Capgemini\Desktop\demo\APIs-Integration\src\main\java\com\example\demo\client\CoinGeckoClient.java
+C:\Users\stleon\OneDrive - Capgemini\Desktop\demo\APIs-Integration\src\main\java\com\example\demo\client\FrankfurterClient.java
+C:\Users\stleon\OneDrive - Capgemini\Desktop\demo\APIs-Integration\src\main\java\com\example\demo\config\ApiClientsConfig.java
+C:\Users\stleon\OneDrive - Capgemini\Desktop\demo\APIs-Integration\src\main\java\com\example\demo\DemoApplication.java
+C:\Users\stleon\OneDrive - Capgemini\Desktop\demo\APIs-Integration\src\main\java\com\example\demo\dto\ConversionResponse.java
+C:\Users\stleon\OneDrive - Capgemini\Desktop\demo\APIs-Integration\src\main\java\com\example\demo\dto\PriceResponse.java
+C:\Users\stleon\OneDrive - Capgemini\Desktop\demo\APIs-Integration\src\main\java\com\example\demo\exception\ExternalApiException.java
+C:\Users\stleon\OneDrive - Capgemini\Desktop\demo\APIs-Integration\src\main\java\com\example\demo\exception\NotFoundException.java
+C:\Users\stleon\OneDrive - Capgemini\Desktop\demo\APIs-Integration\src\main\java\com\example\demo\service\ConversionService.java
+C:\Users\stleon\OneDrive - Capgemini\Desktop\demo\APIs-Integration\src\main\java\com\example\demo\web\ApiExceptionHandler.java
+C:\Users\stleon\OneDrive - Capgemini\Desktop\demo\APIs-Integration\src\main\java\com\example\demo\web\CryptoController.java
