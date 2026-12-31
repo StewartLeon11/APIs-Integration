@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+apis:
+  coingecko:
+    base-url: https://api.coingecko.com/api/v3
+  frankfurter:
+    # v1 aparece como deprecada en favor de v2, pero sigue disponible.
+    base-url: https://api.frankfurter.dev/v1
